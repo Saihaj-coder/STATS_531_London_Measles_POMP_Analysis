@@ -56,7 +56,3 @@ Re-running **`code/`** scripts expects a GPU for large *J* and long wall times; 
 - ℓ\_B is **not** a full joint Model B MLE (epidemic parameters fixed).  
 - Δℓ and AIC are **descriptive** here; standard LRT χ² calibration is **not** claimed.  
 - IF2 uses fewer particles than final BPF; reported numbers use the **final pfilter** runs only.
-
-## Public repo / reuse
-
-Scrub **`hpc/submit_final.sh`** (account, `#SBATCH --mail-user`, paths) before publishing. Course-related project — reuse per instructor policy. Third-party citations: **`report/references.bib`**.
