@@ -25,7 +25,7 @@ Bootstrap particle filter for \(\ell(\theta)\); **IF2** for the Fourier coeffici
 ## Repository
 
 ```
-stats531-london-measles-pomp/
+STATS_531_London_Measles_Analysis/
 ├── report/           blinded.qmd, blinded.pdf, references.bib
 ├── code/             model_spline.py, last_attempt.py, targeted_if2.py,
 │                     final_targeted.py → writes results7.json; precision_eval.py
