@@ -7,7 +7,7 @@ Three things:
 2. 1D likelihood slices along each bs dimension
 3. Better convergence figures using all 10 start results
 
-This gives Ionides the "compelling evidence" he asked for.
+High-precision evaluation supports likelihood-based reporting in the write-up.
 """
 import os, sys, json, time, warnings
 import numpy as np

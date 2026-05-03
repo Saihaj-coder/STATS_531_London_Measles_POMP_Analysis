@@ -3,7 +3,7 @@ Spline seasonality measles model for STATS 531 final project.
 
 Identical to model_001b EXCEPT the fixed school-term seasonal forcing
 is replaced by a flexible 6-basis Fourier spline, following the
-dacca (pp.dacca) approach from Ionides et al.
+dacca (pp.dacca) style seasonal parameterization in pypomp.
 
 Instead of:
     seas = step_function(school_terms, amplitude)
@@ -66,7 +66,7 @@ def _spline_seas(t_mod: jax.Array, bs: jax.Array) -> jax.Array:
 
     Uses 6 Fourier basis functions (3 sin/cos pairs) to represent
     an arbitrary annual periodic function, following the dacca
-    spline approach recommended by Ionides.
+    trigonometric seasonal parameterization (see course notes / pypomp examples).
 
     The basis is:
         s1 = sin(2*pi*t),  s2 = cos(2*pi*t)
