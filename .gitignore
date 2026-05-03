@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+
+# Jupyter / Quarto
+.ipynb_checkpoints/
+_freeze/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*~
+
+# Local / HPC run outputs (optional: track only committed results/)
+final_out*/
+*.log
+.slurm/
