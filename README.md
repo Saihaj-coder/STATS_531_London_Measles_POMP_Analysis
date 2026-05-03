@@ -23,7 +23,7 @@ stats531-london-measles-pomp/
 │   └── results_precision.json
 ├── figures/                  ← Exported PNGs (also reproducible from Quarto chunks)
 ├── hpc/
-│   └── submit_final.sh       Example Great Lakes batch script (edit paths/account)
+│   └── submit_final.sh       Example Great Lakes batch script (edit account, paths, email)
 └── .gitignore
 ```
 
@@ -56,3 +56,7 @@ The checked-in **`results/*.json`** files match the numbers summarized in the re
 ## License / reuse
 
 Course project materials—reuse only in line with your instructor’s policy and team agreements.
+
+## Before making the repo public
+
+Review **`hpc/submit_final.sh`**: it may contain a cluster account line and **`#SBATCH --mail-user=`**. Replace or remove email/account details if you do not want them on GitHub.
